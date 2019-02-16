@@ -1,0 +1,47 @@
+**Welcome to the SBMod wiki!**
+
+**/thelp - lists all commands**
+
+/autoadvert - automatically sends a user defined message
+/autoadverttimer [number] - sets the time between autoadverts
+/stopautoadvert - stops autoadvert
+/autofix - automatically fixes when item is below 30% durability
+/autobuy - automatically buys lottery tickets /ab
+/autoprivate [line3] [line4] - Automatically writes a private sign
+/autospawnmob spawns selected mob every 30 seconds /asm
+/autospawnmob <mob> <amount> <player> - auto /spawnmobs every 30 seconds
+/autospawnmob sheep:rainbow <amount> <player> - cycles through the sheep colours
+/autospawnmob all <amount> <player> - cycles through the sheep colours
+/stopspawnmob stops spawning mobs /ssm
+
+/enchantall - enchants held item to max /eall /godall
+/color - lists the chat formatting color /colour
+/noticeclag - displays ClearLag overlay /nc /clag
+/joincommand list - lists commands to be done when you log in /jc
+/joincommand add - adds a command 
+/joincommand delete - deletes a command
+/setchatprefix [prefix] - Allows you to set a prefix before you chat
+/setchatsuffix [suffix] - Allows you to set a suffix after you chat
+/notify - Toggles your nick appearance in yellow format
+/extranick - lets you add another word to notify
+/delnick - deletes a nickname you set
+
+/toggleafk [Message] - Acts much like /tafk but you have to type it again to deactivate it
+/toggleadvancement - Turns off advancement notifications in chat
+/togglebans - Turns of staff ban notifications in chat /tbans
+/togglelottery - Turns off notifications for the lottery /tlot
+/togglerarecrate - Turns off rare crate key notifications in chat /trare
+/toggleskychat - Turns off Skychat hover game notifications in chat /tsc
+/togglevotes - Turns off notifications for players voting /tvote
+/toggletips - Turns off the Skyblock tips that appear /tt
+/toggleshop - Turns off shop notifications in chat /tshop /ts
+/togglemobarena - Turns off notifications for the mob arena /tma
+/togglewelcome - Turns off welcome message when you cross islands /twelcome
+/togglespawned - Turns off spawned mob notifications in chat /tspawned
+/togglelucky - Turns of lucky rewards in chat /tlucky
+/toggleground - Turns off clear lag notifications in chat /tground
+/togglejoins - Turns off the welcome msg for new player joins /tjoins
+/toggleall - Turns everything off
+/tafk - automatically replies to messages telling users you're afk
+/tafk [message] - adds a custom message to replies
+/toggleafk [message] - Same as /tafk but you have to type it again to deactivate it
